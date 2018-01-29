@@ -3,7 +3,7 @@
 
 This project is my third-year dissertation in computing science at Newcastle University, supervised by Matthew Forshaw.
 
-### Context
+### Context
 
 - Increasing reliance on analytical data for risk mitigation in ventures
 - Comprehensive commercial services exist at project management level to ensure success given the right conditions
