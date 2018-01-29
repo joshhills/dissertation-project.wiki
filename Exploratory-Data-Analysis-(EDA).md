@@ -20,6 +20,8 @@ Each part of the cycle has an:
 - Investigation (e.g. Preprocessing and graphing of data, statistical or probabilistic functions observed)
 - Results (e.g. The take-away from this unit of investigation)
 
-If a strong enough conclusion is observed and agreed upon by my supervisor then basic machine learning will be applied to attempt to utilise its pattern against new data. While this does not necessarily halt investigation (there is no explicit stopping criteria) it does ultimately fulfil the goal of my project.
+If a strong enough conclusion is observed and agreed upon by my supervisor then basic **machine learning** will be applied to attempt to utilise its pattern against new data. While this does not necessarily halt investigation (there is no explicit stopping criteria) it does ultimately fulfil the goal of my project.
 
-The bulk of my final submission will be a subset of the more expository cycles.
+The hope is that each cycle provides inspiration for further ones, and that the final path will be documented as the bulk of my final submission - a subset of the more expository cycles.
+
+![Branching structure of investigation](https://i.imgur.com/n9XFIBU.jpg)
