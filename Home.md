@@ -30,3 +30,7 @@ To use predictive analytics derived from machine learning analysis of big data t
 - I’m going to explore video game update, review and player data to predict aspects of this impact using machine learning
 - I’m going to use a modern technology stack to collect and process the data
 - I’d like to make an interface to present findings, simulate more, and seek feedback from industry professionals
+
+### Useful Links
+
+- ![Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
