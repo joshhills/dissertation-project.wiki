@@ -37,7 +37,7 @@ To use predictive analytics derived from machine learning analysis of big data t
 - [Live Hosted Service](#) // TODO
 - [Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
 
-### Contact
+### Contact
 
 Email: J.Hills1@ncl.ac.uk / joshuamarcushills@gmail.com
 Twitter: @joshmarcushills
