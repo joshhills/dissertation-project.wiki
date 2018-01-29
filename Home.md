@@ -33,4 +33,11 @@ To use predictive analytics derived from machine learning analysis of big data t
 
 ### Useful Links
 
+- [Google Drive](https://drive.google.com/drive/folders/0B5-zgXskyfPpNXhCeTRGMFZPQUU?usp=sharing)
+- [Live Hosted Service](#) // TODO
 - [Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
+
+### Contact
+
+Email: J.Hills1@ncl.ac.uk / joshuamarcushills@gmail.com
+Twitter: @joshmarcushills
