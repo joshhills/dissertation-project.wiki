@@ -33,4 +33,4 @@ To use predictive analytics derived from machine learning analysis of big data t
 
 ### Useful Links
 
-- ![Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
+- [Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
