@@ -8,7 +8,7 @@ The lab notebook details work carried out per-session in a loose, bullet-pointed
 
 ### 'Jupyter' Notebook
 
-The notebook files (found in 'analysis') showcase literate programming that describe my exploration in an in-depth manner. These will be summarised for use in the main write-up. Each discrete assessment will declare an **identifier** for reference (to help those viewing the project repository as a whole).
+The notebook files (found in 'analysis') showcase literate programming that describe my exploration in an in-depth manner. These will be summarised for use in the main write-up.
 
 ### Cycle
 
