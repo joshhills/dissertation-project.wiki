@@ -13,15 +13,20 @@ This project is my third-year dissertation in computing science at Newcastle Uni
 
 ### Aim
 
-To use predictive analytics derived from machine learning analysis of big data to improve decision-making in the new-product-development lifecycle
+To use insights derived from data-mining product analytics to improve decision-making in the new-product-development lifecycle of software.
 
-### Objectives
+### Functional Objectives
 
-- Survey the use of machine learning in digital product development lifecycles
-- Create a scalable system architecture that can aggregate historical and live product data in the problem space
-- To predict the effect of product updates using machine learning analysis
-- To develop an interface to the data to simulate decisions so that it becomes a useful tool
-- To assess the integrity of the findings in a real-world business context
+- Survey the use of analytics and machine learning in digital product development lifecycles. 
+- Create a scalable system architecture that can aggregate historical data in the problem space.
+- To quantify the correlation of product updates with trends in user sentiment and engagement using statistical analysis.
+- To assess the integrity of the findings in a real-world business context.
+- To develop a public interface to the data share findings.
+
+### Personal Objectives
+
+- To learn about modern web technologies such as cloud infrastructure.
+- To learn how to conduct a project in data science and apply the results meaningfully.
 
 ### Summary
 
@@ -34,10 +39,8 @@ To use predictive analytics derived from machine learning analysis of big data t
 ### Useful Links
 
 - [Google Drive](https://drive.google.com/drive/folders/0B5-zgXskyfPpNXhCeTRGMFZPQUU?usp=sharing)
-- [Live Hosted Service](#) // TODO
-- [Python Tutorials (covering most contexts)](http://docs.python-guide.org/en/latest/)
 
 ### Contact
 
-Email: J.Hills1@ncl.ac.uk / joshuamarcushills@gmail.com
+Email: J.Hills1@ncl.ac.uk / josh@jargonify.com
 Twitter: @joshmarcushills
