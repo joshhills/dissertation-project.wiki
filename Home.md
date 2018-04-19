@@ -1,7 +1,7 @@
 # CSC3095: Project & Dissertation
 ## Predictive Analytics in New Product Development
 
-This project is my third-year dissertation in computing science at Newcastle University, supervised by Matthew Forshaw.
+This project is my third-year dissertation in computing science at Newcastle University, supervised by Dr. Matthew Forshaw.
 
 ### Context
 
