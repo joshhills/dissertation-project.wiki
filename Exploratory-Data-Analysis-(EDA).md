@@ -14,13 +14,15 @@ The notebook files (found in 'analysis') showcase literate programming that desc
 
 To ensure the project is structured consistently, an abstract guide for driving exploration is defined. In this way, the project does not follow a linear path to a predetermined conclusion, and all findings are valid and useful. The outcome will be a trail of conclusions wrought from the data that are actionable.
 
-Each part of the cycle has an:
-- Aim (e.g. a hypothesis or specific data point to observe)
-- Purpose (e.g. the onus behind this being explored as the next step)
-- Investigation (e.g. Preprocessing and graphing of data, statistical or probabilistic functions observed)
-- Results (e.g. The take-away from this unit of investigation)
+Each part of the cycle has:
 
-If a strong enough conclusion is observed and agreed upon by my supervisor then basic **machine learning** will be applied to attempt to utilise its pattern against new data. While this does not necessarily halt investigation (there is no explicit stopping criteria) it does ultimately fulfil the goal of my project.
+- Identifier (For reference)
+- Aim (e.g. a hypothesis or specific data point to observe)
+- Operating Assumptions (e.g. accumulative hypotheses verified in some way)
+- Purpose (e.g. the onus behind this being explored as the next step)
+- Investigation (e.g. explanation of problem, manipulation, visualisation of data, with statistical or probabilistic functions observed) repeated _n_ times until aim is asserted)
+- Results (e.g. The take-away from this unit of investigation)
+- Potential Application (e.g. suggestions for how to utilise this information if applicable)
 
 The hope is that each cycle provides inspiration for further ones, and that the final path will be documented as the bulk of my final submission - a subset of the more expository cycles.
 
